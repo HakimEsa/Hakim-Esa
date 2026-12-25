@@ -1,147 +1,258 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ms" class="scroll-smooth">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Abdul Hakim bin Mohamed Esa — Executive Portfolio</title>
+  <title>Abdul Hakim bin Mohamed Esa | Enterprise & Public Sector BD</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <style>
-    * { box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-    body { margin: 0; background: #f1f5f9; color: #0f172a; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    header { background: #020617; color: #ffffff; border-bottom: 1px solid #1e293b; position: sticky; top: 0; z-index: 20; }
-    .hdr { max-width: 1024px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 14px; }
-    .brand img { width: 52px; height: 52px; border-radius: 9999px; object-fit: cover; border: 2px solid #60a5fa; background: #1e293b; }
-    .brand-name { margin: 0; font-weight: 700; font-size: 16px; letter-spacing: 0.01em; }
-    .brand-role { margin: 3px 0 0; font-size: 12px; color: #cbd5e1; }
-    nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; font-weight: 500; }
-    nav a { color: #e2e8f0; text-decoration: none; }
-    nav a:hover { color: #60a5fa; }
-    main { max-width: 1024px; margin: 0 auto; padding: 32px 24px 64px; }
-    .hero { background: linear-gradient(135deg, #0f172a 0%, #172554 60%, #1e3a8a 100%); color: #ffffff; border-radius: 18px; padding: 36px; margin-bottom: 24px; box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14); }
-    .hero-tag { margin: 0; color: #93c5fd; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
-    .hero h1 { margin: 10px 0 0; font-size: 32px; line-height: 1.18; }
-    .hero p { margin: 14px 0 0; color: #e2e8f0; font-size: 16px; line-height: 1.65; max-width: 740px; }
-    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 24px; }
-    .stat { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(147, 197, 253, 0.25); border-radius: 12px; padding: 14px 16px; }
-    .stat-val { font-size: 20px; font-weight: 700; color: #ffffff; }
-    .stat-lbl { font-size: 12px; color: #cbd5e1; margin-top: 4px; }
-    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; margin-top: 14px; }
-    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04); }
-    .card h2 { margin: 0 0 12px; color: #0f172a; font-size: 21px; border-left: 4px solid #1d4ed8; padding-left: 12px; }
-    .card p { margin: 0; color: #475569; line-height: 1.65; }
-    .item { border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; background: #f8fafc; }
-    .item h3 { margin: 0 0 6px; font-size: 16px; color: #172554; }
-    .item .meta { font-size: 12px; font-weight: 600; color: #2563eb; margin-bottom: 8px; }
-    ul { margin: 8px 0 0; padding-left: 18px; color: #334155; line-height: 1.65; }
-    .contact-box { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 12px; }
-    .contact-card { padding: 16px; border-radius: 12px; background: #f8fafc; border: 1px solid #cbd5e1; }
-    .contact-card strong { display: block; font-size: 12px; text-transform: uppercase; color: #64748b; letter-spacing: 0.04em; }
-    .contact-card span { display: block; margin-top: 6px; font-size: 15px; font-weight: 600; color: #0f172a; }
-    footer { text-align: center; color: #64748b; font-size: 13px; padding: 24px; border-top: 1px solid #e2e8f0; background: #ffffff; }
+    body { font-family: 'Plus Jakarta Sans', sans-serif; background: #FFFFFF; color: #05080F; }
+    .hero-surface { background: linear-gradient(135deg, #05080F 0%, #0B192C 55%, #102A43 100%); }
   </style>
 </head>
-<body>
-  <header>
-    <div class="hdr">
-      <div class="brand">
-        <img src="IMG-20261012-WA0004(1).jpg" alt="Abdul Hakim bin Mohamed Esa" />
+<body class="antialiased selection:bg-[#2563EB] selection:text-white">
+
+  <!-- Header -->
+  <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-[#CBD5E1]">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3">
+        <span class="w-10 h-10 rounded-xl bg-[#0B192C] text-[#2563EB] border border-[#2563EB] font-extrabold text-sm flex items-center justify-center">HE</span>
         <div>
-          <p class="brand-name">Abdul Hakim bin Mohamed Esa</p>
-          <p class="brand-role">Senior Business Development Manager · Public Sector &amp; GLC</p>
+          <div class="text-sm font-extrabold text-[#05080F]">Hakim <span class="text-[#2563EB]">Esa</span></div>
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-[#64748B]">Govt &bull; GLC &bull; Enterprise ICT</div>
         </div>
-      </div>
-      <nav>
-        <a href="#projects">Projects</a>
-        <a href="#experience">Experience</a>
-        <a href="#ecosystem">Ecosystem</a>
-        <a href="#contact">Contact</a>
+      </a>
+      <nav class="hidden md:flex items-center gap-6 text-sm font-semibold text-[#0B192C]">
+        <a href="#about" class="hover:text-[#2563EB]">About</a>
+        <a href="#experience" class="hover:text-[#2563EB]">Experience</a>
+        <a href="#projects" class="hover:text-[#2563EB]">Projects</a>
+        <a href="#ecosystem" class="hover:text-[#2563EB]">Ecosystem</a>
+        <a href="#contact" class="px-4 py-2 rounded-full bg-[#2563EB] text-white hover:bg-[#0B192C] transition">Contact</a>
       </nav>
     </div>
   </header>
 
-  <main>
-    <section class="hero">
-      <p class="hero-tag">2017–2026 · Executive Profile</p>
-      <h1>Enterprise &amp; Public Sector Tech Procurement</h1>
-      <p>Leading strategic pursuits, tender governance, commercial structuring, and stakeholder alignment across GLC, statutory bodies, and federal/state agencies in Malaysia.</p>
-      <div class="stats">
-        <div class="stat">
-          <div class="stat-val">2017–2026</div>
-          <div class="stat-lbl">Track Record in B2G &amp; Enterprise</div>
+  <!-- Hero + Avatar -->
+  <section id="top" class="hero-surface text-white py-14 sm:py-20 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+      <div class="lg:col-span-8 space-y-5">
+        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0B192C] border border-[#64748B]/40 text-xs font-semibold text-[#CBD5E1]">
+          <span class="w-2 h-2 rounded-full bg-[#2563EB]"></span>
+          Senior Business Development &bull; Public Sector &amp; GLC Advisory
         </div>
-        <div class="stat">
-          <div class="stat-val">RFP / Tender</div>
-          <div class="stat-lbl">Capture Planning &amp; Governance</div>
-        </div>
-        <div class="stat">
-          <div class="stat-val">Kuala Lumpur</div>
-          <div class="stat-lbl">Ampang Jaya · Klang Valley</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="projects" class="card">
-      <h2>Selected Projects</h2>
-      <div class="grid-2">
-        <div class="item">
-          <div class="meta">Public Sector Digitalisation</div>
-          <h3>Enterprise Infrastructure &amp; Cloud Readiness</h3>
-          <p>Coordinated solution architecture, compliance documentation, and commercial proposals for institutional IT modernisation.</p>
-        </div>
-        <div class="item">
-          <div class="meta">Procurement &amp; Bid Management</div>
-          <h3>Multi-Party Tender &amp; Consortium Pursuits</h3>
-          <p>Aligned OEM licensing, SLA commitments, and delivery milestones across prime contractors and specialist partners.</p>
+        <h1 class="text-3xl sm:text-5xl font-extrabold tracking-tight leading-tight">
+          Abdul Hakim <span class="text-[#2563EB]">bin Mohamed Esa</span>
+        </h1>
+        <p class="text-sm sm:text-base text-[#CBD5E1] leading-relaxed max-w-3xl">
+          Peneraju pembangunan perniagaan dengan pengalaman hampir 12 tahun menstruktur kontrak ICT, CPaaS, keselamatan siber, penyelesaian AI/Web3/VR, serta pematuhan MDEC untuk tenaga kerja asing berpengetahuan bersama kementerian, GLC, dan perusahaan.
+        </p>
+        <div class="flex flex-wrap gap-3 pt-2">
+          <a href="#projects" class="px-5 py-3 rounded-full bg-[#2563EB] text-white text-sm font-bold hover:bg-[#1D4ED8] transition">Lihat Projek (#projects)</a>
+          <a href="#ecosystem" class="px-5 py-3 rounded-full bg-[#0B192C] text-white border border-[#CBD5E1]/40 text-sm font-bold hover:border-[#2563EB] transition">Agensi &amp; Prinsipal</a>
         </div>
       </div>
-    </section>
 
-    <section id="experience" class="card">
-      <h2>Experience (2017–2026)</h2>
-      <div class="item">
-        <div class="meta">2017–2026</div>
-        <h3>Senior Business Development Manager</h3>
-        <ul>
-          <li>Own end-to-end account strategy, pipeline qualification, and executive stakeholder engagement.</li>
-          <li>Lead RFP/RFI responses, pricing governance, risk reviews, and post-award handover.</li>
-          <li>Bridge technical pre-sales, legal/finance teams, and client procurement committees.</li>
+      <div class="lg:col-span-4 flex justify-center">
+        <div class="w-60 sm:w-64 rounded-2xl overflow-hidden border-2 border-[#2563EB] bg-[#0B192C] shadow-2xl">
+          <img
+            src="avatar.jpg"
+            alt="Abdul Hakim bin Mohamed Esa"
+            class="w-full h-72 object-cover object-top"
+            onerror="this.style.display='none'; document.getElementById('avatarFallback').classList.remove('hidden');"
+          />
+          <div id="avatarFallback" class="hidden h-72 flex items-center justify-center text-center p-6 text-xs text-[#CBD5E1]">
+            Muat naik fail <strong class="text-white mx-1">avatar.jpg</strong> di folder root repo GitHub.
+          </div>
+          <div class="px-4 py-3 bg-[#05080F] border-t border-[#64748B]/30">
+            <div class="text-xs font-bold text-white">Ampang, Kuala Lumpur</div>
+            <div class="text-[11px] text-[#CBD5E1]">+6011 2708 2849 &bull; hackhem@gmail.com</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-14 px-4 sm:px-6 bg-white border-b border-[#CBD5E1]">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div class="md:col-span-2 bg-[#F1F5F9] rounded-2xl p-6 border border-[#CBD5E1]">
+        <div class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Executive Profile</div>
+        <h2 class="text-2xl font-extrabold text-[#05080F] mt-1">Rundingan C-Level, Perolehan Sektor Awam &amp; Delivery</h2>
+        <p class="mt-3 text-sm text-[#0B192C] leading-relaxed">
+          Berpengalaman mengurus kitaran jualan penuh, penyelarasan prinsipal teknologi, pengurusan akaun GLC, serta pengoperasian pengambilan kontrak IT dan pematuhan pas kerja MDEC. Pemegang Ijazah Sarjana Muda Pengurusan Sukan (Kepujian), UiTM.
+        </p>
+      </div>
+      <div class="bg-[#0B192C] text-white rounded-2xl p-6 flex flex-col justify-between">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Rujukan</div>
+          <div class="mt-3 text-sm space-y-2 text-[#CBD5E1]">
+            <div><strong class="text-white">Mr. Hazwan</strong> — Project Partnership (013-3775342)</div>
+            <div><strong class="text-white">Ms. Joanne</strong> — HOD Project (018-7852612)</div>
+          </div>
+        </div>
+        <div class="mt-6 text-xs text-[#CBD5E1]">Bahasa: Bahasa Malaysia &amp; English</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="py-14 px-4 sm:px-6 bg-[#F1F5F9] border-b border-[#CBD5E1]">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-2xl sm:text-3xl font-extrabold text-[#05080F]">Pengalaman Kerjaya</h2>
+      <div class="mt-6 grid grid-cols-1 md:grid-cols-2 gap-5">
+        <div class="bg-white rounded-2xl p-6 border border-[#CBD5E1]">
+          <div class="text-xs font-bold text-[#2563EB]">Dec 2021 – Aug 2026</div>
+          <h3 class="text-lg font-extrabold text-[#05080F] mt-1">Senior Business Development Manager</h3>
+          <div class="text-xs font-semibold text-[#64748B]">Dutajaya Media Sdn Bhd</div>
+          <p class="mt-3 text-sm text-[#0B192C]">Penilaian komersial CPaaS/SaaS (termasuk SmartConnect AI &amp; Blockchain), penyelesaian VR, rekrutmen kontrak IT, serta pematuhan MDEC untuk Foreign Knowledge Workers.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-[#CBD5E1]">
+          <div class="text-xs font-bold text-[#2563EB]">Jul 2020 – Nov 2021</div>
+          <h3 class="text-lg font-extrabold text-[#05080F] mt-1">Business Development Manager</h3>
+          <div class="text-xs font-semibold text-[#64748B]">TechnoDex Berhad</div>
+          <p class="mt-3 text-sm text-[#0B192C]">Kertas cadangan kementerian/agensi, aplikasi blockchain GLC, keselamatan siber, dan bundling bersama prinsipal (Hytera, Accubits, SOCRadar).</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-[#CBD5E1]">
+          <div class="text-xs font-bold text-[#2563EB]">Jan 2019 – May 2020</div>
+          <h3 class="text-lg font-extrabold text-[#05080F] mt-1">Business Development Manager</h3>
+          <div class="text-xs font-semibold text-[#64748B]">Sinch – ACL Max Global</div>
+          <p class="mt-3 text-sm text-[#0B192C]">Kontrak komunikasi awan kritikal (SELCARE, Amanah Raya Berhad), CPaaS pelbagai saluran, dan perluasan pasaran platform Credence.</p>
+        </div>
+        <div class="bg-white rounded-2xl p-6 border border-[#CBD5E1]">
+          <div class="text-xs font-bold text-[#2563EB]">Mar 2017 – Dec 2018</div>
+          <h3 class="text-lg font-extrabold text-[#05080F] mt-1">Business Solution Specialist (APAC)</h3>
+          <div class="text-xs font-semibold text-[#64748B]">M3 Technologies (Asia) Berhad</div>
+          <p class="mt-3 text-sm text-[#0B192C]">Kontrak perisian &amp; perkakasan interaktif (Perodua Malaysia, KPJ Medical Group, Securities Commission Malaysia), CMS, kiosk, CRM, dan HRMS.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects (#projects anchor) -->
+  <section id="projects" class="py-16 px-4 sm:px-6 bg-white border-b border-[#CBD5E1]">
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-wrap items-end justify-between gap-4 mb-8">
+        <div>
+          <div class="text-xs font-bold uppercase tracking-wider text-[#2563EB]">Ringkasan Projek (2017–2026)</div>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-[#05080F] mt-1">Rekod Pelaksanaan &amp; Inisiatif</h2>
+        </div>
+        <div class="flex flex-wrap gap-2" id="filters">
+          <button data-filter="all" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#0B192C] text-white">Semua</button>
+          <button data-filter="2017-2019" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#F1F5F9] text-[#05080F] border border-[#CBD5E1]">2017–2019</button>
+          <button data-filter="2020-2021" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#F1F5F9] text-[#05080F] border border-[#CBD5E1]">2020–2021 (RFQ)</button>
+          <button data-filter="2021-2026" class="filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#F1F5F9] text-[#05080F] border border-[#CBD5E1]">2021–2026</button>
+        </div>
+      </div>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5" id="projectGrid">
+        <article class="proj-card rounded-2xl border border-[#CBD5E1] p-5 bg-[#F1F5F9]" data-era="2017-2019">
+          <span class="text-[11px] font-bold text-[#2563EB]">2017–2018</span>
+          <h3 class="text-base font-extrabold text-[#05080F] mt-1">CMS, Apps, Omnichannel &amp; HRMS</h3>
+          <p class="mt-2 text-xs text-[#0B192C] leading-relaxed">Panel interaktif &amp; CMS Perodua Malaysia, CMS &amp; skrin LED KPJ Medical Group, aplikasi mudah alih Securities Commission Malaysia, serta HRMS/CRM PKS.</p>
+        </article>
+
+        <article class="proj-card rounded-2xl border border-[#CBD5E1] p-5 bg-[#F1F5F9]" data-era="2017-2019">
+          <span class="text-[11px] font-bold text-[#2563EB]">2019</span>
+          <h3 class="text-base font-extrabold text-[#05080F] mt-1">Omnichannel &amp; CPaaS (Credence)</h3>
+          <p class="mt-2 text-xs text-[#0B192C] leading-relaxed">Messaging API, WhatsApp Business API &amp; SMS untuk SELCARE (MBI Selangor), API Amanah Raya Berhad, Rakuten Trade, serta SMS/email blast NADMA &amp; PKS.</p>
+        </article>
+
+        <article class="proj-card rounded-2xl border border-[#CBD5E1] p-5 bg-[#F1F5F9]" data-era="2020-2021">
+          <span class="text-[11px] font-bold text-[#2563EB]">2020</span>
+          <h3 class="text-base font-extrabold text-[#05080F] mt-1">Sektor Awam, Keselamatan &amp; Bundling</h3>
+          <p class="mt-2 text-xs text-[#0B192C] leading-relaxed">Urus niaga U Mobile, cadangan Hytera kepada PDRM, peranti Hikvision sektor perubatan, aplikasi Negeri Kedah &amp; UUM, TNB (Accubits blockchain), POSMAC, dan KPKT MLCB.</p>
+        </article>
+
+        <article class="proj-card rounded-2xl border border-[#CBD5E1] p-5 bg-[#F1F5F9]" data-era="2020-2021">
+          <span class="text-[11px] font-bold text-[#2563EB]">Nov 2021 (RFQ)</span>
+          <h3 class="text-base font-extrabold text-[#05080F] mt-1">U Mobile Firewall Policy Analyzer RFQ</h3>
+          <p class="mt-2 text-xs text-[#0B192C] leading-relaxed">Sebut harga TechnoDex Solutions (RM439,074.79 bersih termasuk SST 6% pada opsyen pertama; RM1,165,165.73 bersih pada opsyen kedua) merangkumi langganan, latihan &amp; sokongan.</p>
+        </article>
+
+        <article class="proj-card rounded-2xl border border-[#CBD5E1] p-5 bg-[#F1F5F9]" data-era="2020-2021">
+          <span class="text-[11px] font-bold text-[#2563EB]">Dec 2020 (Dek)</span>
+          <h3 class="text-base font-extrabold text-[#05080F] mt-1">Hytera Solution RMPnet (PDRM)</h3>
+          <p class="mt-2 text-xs text-[#0B192C] leading-relaxed">Dek pembentangan sistem komunikasi DMR &amp; LTE bersepadu, pusat dispatch, dan Body Worn Camera untuk menggantikan infrastruktur legasi.</p>
+        </article>
+
+        <article class="proj-card rounded-2xl border border-[#CBD5E1] p-5 bg-[#F1F5F9]" data-era="2021-2026">
+          <span class="text-[11px] font-bold text-[#2563EB]">2021–2026</span>
+          <h3 class="text-base font-extrabold text-[#05080F] mt-1">Web3, AI, VR &amp; Pematuhan MDEC</h3>
+          <p class="mt-2 text-xs text-[#0B192C] leading-relaxed">Platform Web3/pembayaran, SmartConnect AI, VR (pendidikan, pelancongan &amp; komersial), geran animasi MDEC, tadbir urus siber, dan staf kontrak IT FKW.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Ecosystem -->
+  <section id="ecosystem" class="py-14 px-4 sm:px-6 bg-[#F1F5F9] border-b border-[#CBD5E1]">
+    <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5">
+      <div class="bg-white rounded-2xl p-5 border border-[#CBD5E1]">
+        <h3 class="text-sm font-extrabold text-[#0B192C] uppercase">Agensi &amp; GLC</h3>
+        <ul class="mt-3 text-xs text-[#0B192C] space-y-1.5">
+          <li>KDN, PDRM, NADMA, JPJ</li>
+          <li>KPM / KPT, Kementerian Digital &amp; Komunikasi</li>
+          <li>MDEC, MIDA, KPKT, Pertahanan</li>
+          <li>Selangor, Kedah, TNB, U Mobile</li>
         </ul>
       </div>
-    </section>
-
-    <section id="ecosystem" class="card">
-      <h2>Ecosystem</h2>
-      <div class="grid-2">
-        <div class="item">
-          <h3>Technology &amp; Delivery Partners</h3>
-          <p>Global OEMs, managed service providers, cybersecurity specialists, and local systems integrators.</p>
-        </div>
-        <div class="item">
-          <h3>Institutional Stakeholders</h3>
-          <p>GLC procurement units, ministries, advisory panels, and project management offices.</p>
-        </div>
+      <div class="bg-white rounded-2xl p-5 border border-[#CBD5E1]">
+        <h3 class="text-sm font-extrabold text-[#0B192C] uppercase">Principal &amp; Partner</h3>
+        <ul class="mt-3 text-xs text-[#0B192C] space-y-1.5">
+          <li>Accubits (Digital &amp; AI)</li>
+          <li>Frends (iPaaS &amp; automasi data)</li>
+          <li>Net Assist &bull; Xopenhub (perlu sah mandat)</li>
+          <li>SOCRadar &bull; Provenir</li>
+        </ul>
       </div>
-    </section>
-
-    <section id="contact" class="card">
-      <h2>Contact</h2>
-      <p>Available for executive advisory, strategic partnerships, and public-sector pursuit discussions.</p>
-      <div class="contact-box">
-        <div class="contact-card">
-          <strong>Location</strong>
-          <span>Ampang Jaya / Kuala Lumpur, Malaysia</span>
-        </div>
-        <div class="contact-card">
-          <strong>Repository</strong>
-          <span>github.com/HakimEsa/Hakim-Esa</span>
-        </div>
+      <div class="bg-white rounded-2xl p-5 border border-[#CBD5E1]">
+        <h3 class="text-sm font-extrabold text-[#0B192C] uppercase">Software &amp; Hardware</h3>
+        <ul class="mt-3 text-xs text-[#0B192C] space-y-1.5">
+          <li>Hytera, Hikvision, Posmac</li>
+          <li>Digital Interactive / Panel Device</li>
+          <li>HubSpot, Salesforce, Apollo, Credence</li>
+          <li>Built-in CRM &bull; HRMS / i3teamworks</li>
+        </ul>
       </div>
-    </section>
-  </main>
+      <div class="bg-white rounded-2xl p-5 border border-[#CBD5E1]">
+        <h3 class="text-sm font-extrabold text-[#0B192C] uppercase">Cybersecurity</h3>
+        <ul class="mt-3 text-xs text-[#0B192C] space-y-1.5">
+          <li>Pentest (EZSecure)</li>
+          <li>SOC &amp; alat keselamatan siber berkaitan</li>
+        </ul>
+      </div>
+    </div>
+  </section>
 
-  <footer>
-    &copy; 2026 Abdul Hakim bin Mohamed Esa. All rights reserved.
+  <!-- Contact -->
+  <footer id="contact" class="bg-[#05080F] text-white py-10 px-4 sm:px-6">
+    <div class="max-w-6xl mx-auto flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs text-[#CBD5E1]">
+      <div><strong class="text-white">Abdul Hakim bin Mohamed Esa</strong> &bull; Ampang, Kuala Lumpur</div>
+      <div class="flex flex-wrap gap-4">
+        <a href="mailto:hackhem@gmail.com" class="hover:text-[#2563EB]">hackhem@gmail.com</a>
+        <span>+6011 2708 2849</span>
+      </div>
+    </div>
   </footer>
+
+  <script>
+    const btns = document.querySelectorAll('.filter-btn');
+    const cards = document.querySelectorAll('.proj-card');
+    btns.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const era = btn.dataset.filter;
+        btns.forEach(b => {
+          b.className = 'filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#F1F5F9] text-[#05080F] border border-[#CBD5E1]';
+        });
+        btn.className = 'filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-[#0B192C] text-white';
+        cards.forEach(card => {
+          card.classList.toggle('hidden', era !== 'all' && card.dataset.era !== era);
+        });
+      });
+    });
+  </script>
 </body>
 </html>
