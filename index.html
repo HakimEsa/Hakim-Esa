@@ -6,24 +6,39 @@
   <title>Abdul Hakim bin Mohamed Esa — Executive Portfolio</title>
   <style>
     * { box-sizing: border-box; }
-    body { margin: 0; background: #f1f5f9; color: #0f172a; font-family: system-ui, -apple-system, sans-serif; }
-    header { background: #020617; color: #fff; }
-    .hdr { max-width: 960px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: #f1f5f9; color: #0f172a; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
+    header { background: #020617; color: #ffffff; border-bottom: 1px solid #1e293b; position: sticky; top: 0; z-index: 20; }
+    .hdr { max-width: 1024px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
     .brand { display: flex; align-items: center; gap: 14px; }
-    .brand img { width: 48px; height: 48px; border-radius: 9999px; object-fit: cover; border: 1px solid #60a5fa; }
-    .brand-name { margin: 0; font-weight: 600; font-size: 16px; }
-    .brand-role { margin: 2px 0 0; font-size: 12px; color: #cbd5e1; }
-    nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; }
+    .brand img { width: 52px; height: 52px; border-radius: 9999px; object-fit: cover; border: 2px solid #60a5fa; background: #1e293b; }
+    .brand-name { margin: 0; font-weight: 700; font-size: 16px; letter-spacing: 0.01em; }
+    .brand-role { margin: 3px 0 0; font-size: 12px; color: #cbd5e1; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; font-weight: 500; }
     nav a { color: #e2e8f0; text-decoration: none; }
     nav a:hover { color: #60a5fa; }
-    main { max-width: 960px; margin: 0 auto; padding: 36px 24px 64px; }
-    .hero { background: #172554; color: #fff; border-radius: 16px; padding: 32px; margin-bottom: 24px; }
-    .hero-tag { margin: 0; color: #93c5fd; font-size: 14px; font-weight: 500; }
-    .hero h1 { margin: 10px 0 0; font-size: 30px; line-height: 1.2; }
-    .hero p { margin: 12px 0 0; color: #e2e8f0; line-height: 1.6; max-width: 680px; }
-    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; margin-bottom: 20px; }
-    .card h2 { margin: 0 0 8px; color: #172554; font-size: 20px; }
-    .card p { margin: 0; color: #475569; line-height: 1.6; }
+    main { max-width: 1024px; margin: 0 auto; padding: 32px 24px 64px; }
+    .hero { background: linear-gradient(135deg, #0f172a 0%, #172554 60%, #1e3a8a 100%); color: #ffffff; border-radius: 18px; padding: 36px; margin-bottom: 24px; box-shadow: 0 12px 30px rgba(15, 23, 42, 0.14); }
+    .hero-tag { margin: 0; color: #93c5fd; font-size: 13px; font-weight: 600; letter-spacing: 0.06em; text-transform: uppercase; }
+    .hero h1 { margin: 10px 0 0; font-size: 32px; line-height: 1.18; }
+    .hero p { margin: 14px 0 0; color: #e2e8f0; font-size: 16px; line-height: 1.65; max-width: 740px; }
+    .stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; margin-top: 24px; }
+    .stat { background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(147, 197, 253, 0.25); border-radius: 12px; padding: 14px 16px; }
+    .stat-val { font-size: 20px; font-weight: 700; color: #ffffff; }
+    .stat-lbl { font-size: 12px; color: #cbd5e1; margin-top: 4px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; margin-top: 14px; }
+    .card { background: #ffffff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; margin-bottom: 20px; box-shadow: 0 2px 10px rgba(15, 23, 42, 0.04); }
+    .card h2 { margin: 0 0 12px; color: #0f172a; font-size: 21px; border-left: 4px solid #1d4ed8; padding-left: 12px; }
+    .card p { margin: 0; color: #475569; line-height: 1.65; }
+    .item { border: 1px solid #e2e8f0; border-radius: 12px; padding: 18px; background: #f8fafc; }
+    .item h3 { margin: 0 0 6px; font-size: 16px; color: #172554; }
+    .item .meta { font-size: 12px; font-weight: 600; color: #2563eb; margin-bottom: 8px; }
+    ul { margin: 8px 0 0; padding-left: 18px; color: #334155; line-height: 1.65; }
+    .contact-box { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin-top: 12px; }
+    .contact-card { padding: 16px; border-radius: 12px; background: #f8fafc; border: 1px solid #cbd5e1; }
+    .contact-card strong { display: block; font-size: 12px; text-transform: uppercase; color: #64748b; letter-spacing: 0.04em; }
+    .contact-card span { display: block; margin-top: 6px; font-size: 15px; font-weight: 600; color: #0f172a; }
+    footer { text-align: center; color: #64748b; font-size: 13px; padding: 24px; border-top: 1px solid #e2e8f0; background: #ffffff; }
   </style>
 </head>
 <body>
@@ -47,30 +62,86 @@
 
   <main>
     <section class="hero">
-      <p class="hero-tag">2017–2026 · 12-Year Career Track</p>
+      <p class="hero-tag">2017–2026 · Executive Profile</p>
       <h1>Enterprise &amp; Public Sector Tech Procurement</h1>
-      <p>Leading strategic pursuits, tender governance, and stakeholder alignment across GLC and government accounts.</p>
+      <p>Leading strategic pursuits, tender governance, commercial structuring, and stakeholder alignment across GLC, statutory bodies, and federal/state agencies in Malaysia.</p>
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-val">2017–2026</div>
+          <div class="stat-lbl">Track Record in B2G &amp; Enterprise</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">RFP / Tender</div>
+          <div class="stat-lbl">Capture Planning &amp; Governance</div>
+        </div>
+        <div class="stat">
+          <div class="stat-val">Kuala Lumpur</div>
+          <div class="stat-lbl">Ampang Jaya · Klang Valley</div>
+        </div>
+      </div>
     </section>
 
     <section id="projects" class="card">
       <h2>Selected Projects</h2>
-      <p>Key public-sector digital transformation and procurement engagements.</p>
+      <div class="grid-2">
+        <div class="item">
+          <div class="meta">Public Sector Digitalisation</div>
+          <h3>Enterprise Infrastructure &amp; Cloud Readiness</h3>
+          <p>Coordinated solution architecture, compliance documentation, and commercial proposals for institutional IT modernisation.</p>
+        </div>
+        <div class="item">
+          <div class="meta">Procurement &amp; Bid Management</div>
+          <h3>Multi-Party Tender &amp; Consortium Pursuits</h3>
+          <p>Aligned OEM licensing, SLA commitments, and delivery milestones across prime contractors and specialist partners.</p>
+        </div>
+      </div>
     </section>
 
     <section id="experience" class="card">
       <h2>Experience (2017–2026)</h2>
-      <p>Senior Business Development Manager — capture planning, RFP response, and contract closure.</p>
+      <div class="item">
+        <div class="meta">2017–2026</div>
+        <h3>Senior Business Development Manager</h3>
+        <ul>
+          <li>Own end-to-end account strategy, pipeline qualification, and executive stakeholder engagement.</li>
+          <li>Lead RFP/RFI responses, pricing governance, risk reviews, and post-award handover.</li>
+          <li>Bridge technical pre-sales, legal/finance teams, and client procurement committees.</li>
+        </ul>
+      </div>
     </section>
 
     <section id="ecosystem" class="card">
       <h2>Ecosystem</h2>
-      <p>OEM partners, systems integrators, advisory panels, and institutional stakeholders.</p>
+      <div class="grid-2">
+        <div class="item">
+          <h3>Technology &amp; Delivery Partners</h3>
+          <p>Global OEMs, managed service providers, cybersecurity specialists, and local systems integrators.</p>
+        </div>
+        <div class="item">
+          <h3>Institutional Stakeholders</h3>
+          <p>GLC procurement units, ministries, advisory panels, and project management offices.</p>
+        </div>
+      </div>
     </section>
 
     <section id="contact" class="card">
       <h2>Contact</h2>
-      <p>Ampang Jaya / Kuala Lumpur, Malaysia.</p>
+      <p>Available for executive advisory, strategic partnerships, and public-sector pursuit discussions.</p>
+      <div class="contact-box">
+        <div class="contact-card">
+          <strong>Location</strong>
+          <span>Ampang Jaya / Kuala Lumpur, Malaysia</span>
+        </div>
+        <div class="contact-card">
+          <strong>Repository</strong>
+          <span>github.com/HakimEsa/Hakim-Esa</span>
+        </div>
+      </div>
     </section>
   </main>
+
+  <footer>
+    &copy; 2026 Abdul Hakim bin Mohamed Esa. All rights reserved.
+  </footer>
 </body>
 </html>
