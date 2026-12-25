@@ -4,25 +4,73 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Abdul Hakim bin Mohamed Esa — Executive Portfolio</title>
-  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; background: #f1f5f9; color: #0f172a; font-family: system-ui, -apple-system, sans-serif; }
+    header { background: #020617; color: #fff; }
+    .hdr { max-width: 960px; margin: 0 auto; padding: 20px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .brand img { width: 48px; height: 48px; border-radius: 9999px; object-fit: cover; border: 1px solid #60a5fa; }
+    .brand-name { margin: 0; font-weight: 600; font-size: 16px; }
+    .brand-role { margin: 2px 0 0; font-size: 12px; color: #cbd5e1; }
+    nav { display: flex; flex-wrap: wrap; gap: 18px; font-size: 14px; }
+    nav a { color: #e2e8f0; text-decoration: none; }
+    nav a:hover { color: #60a5fa; }
+    main { max-width: 960px; margin: 0 auto; padding: 36px 24px 64px; }
+    .hero { background: #172554; color: #fff; border-radius: 16px; padding: 32px; margin-bottom: 24px; }
+    .hero-tag { margin: 0; color: #93c5fd; font-size: 14px; font-weight: 500; }
+    .hero h1 { margin: 10px 0 0; font-size: 30px; line-height: 1.2; }
+    .hero p { margin: 12px 0 0; color: #e2e8f0; line-height: 1.6; max-width: 680px; }
+    .card { background: #fff; border: 1px solid #e2e8f0; border-radius: 16px; padding: 28px; margin-bottom: 20px; }
+    .card h2 { margin: 0 0 8px; color: #172554; font-size: 20px; }
+    .card p { margin: 0; color: #475569; line-height: 1.6; }
+  </style>
 </head>
-<body class="bg-slate-100 text-slate-900">
-  <header class="bg-slate-950 text-white">
-    <div class="max-w-5xl mx-auto px-6 py-5 flex flex-wrap items-center justify-between gap-4">
-      <div class="flex items-center gap-4">
-        <img
-          src="IMG-20261012-WA0004(1).jpg"
-          alt="Abdul Hakim bin Mohamed Esa"
-          class="w-12 h-12 rounded-full object-cover border border-blue-400"
-        />
+<body>
+  <header>
+    <div class="hdr">
+      <div class="brand">
+        <img src="IMG-20261012-WA0004(1).jpg" alt="Abdul Hakim bin Mohamed Esa" />
         <div>
-          <p class="font-semibold tracking-tight">Abdul Hakim bin Mohamed Esa</p>
-          <p class="text-xs text-slate-300">Senior Business Development Manager · Public Sector &amp; GLC</p>
+          <p class="brand-name">Abdul Hakim bin Mohamed Esa</p>
+          <p class="brand-role">Senior Business Development Manager · Public Sector &amp; GLC</p>
         </div>
       </div>
-      <nav class="flex gap-5 text-sm text-slate-200">
-        <a href="#projects" class="hover:text-blue-400">Projects</a>
-        <a href="#experience" class="hover:text-blue-400">Experience</a>
-        <a href="#ecosystem" class="hover:text-blue-400">Ecosystem</a>
-        <a href="#contact" class="hover:text-blue-400">Contact</a>
-      </nav
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#ecosystem">Ecosystem</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="hero-tag">2017–2026 · 12-Year Career Track</p>
+      <h1>Enterprise &amp; Public Sector Tech Procurement</h1>
+      <p>Leading strategic pursuits, tender governance, and stakeholder alignment across GLC and government accounts.</p>
+    </section>
+
+    <section id="projects" class="card">
+      <h2>Selected Projects</h2>
+      <p>Key public-sector digital transformation and procurement engagements.</p>
+    </section>
+
+    <section id="experience" class="card">
+      <h2>Experience (2017–2026)</h2>
+      <p>Senior Business Development Manager — capture planning, RFP response, and contract closure.</p>
+    </section>
+
+    <section id="ecosystem" class="card">
+      <h2>Ecosystem</h2>
+      <p>OEM partners, systems integrators, advisory panels, and institutional stakeholders.</p>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Ampang Jaya / Kuala Lumpur, Malaysia.</p>
+    </section>
+  </main>
+</body>
+</html>
